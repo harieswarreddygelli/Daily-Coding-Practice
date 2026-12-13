@@ -16,15 +16,18 @@ class Dll:
             self.head.pre = nn
         self.head = nn
         
-    def InsertAtEnd(self,data):
-        nn=Node(data)
+    def InsertAtEnd(self, data):
+        nn = Node(data)
         if self.head is None:
             self.head = nn
             return
-        temp=self.head
+
+        temp = self.head
         while temp.next:
-            temp=temp.next
-        nn.pre=temp
+            temp = temp.next
+
+        temp.next = nn
+        nn.pre = temp
 
         
     def display(self):
