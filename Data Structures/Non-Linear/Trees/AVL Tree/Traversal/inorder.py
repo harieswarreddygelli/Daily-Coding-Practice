@@ -140,3 +140,4 @@ if __name__ == "__main__":
         tree.insert(value)
 
     print("Inorder (sorted):", tree.inorder())  # [10, 15, 20, 30, 40]
+

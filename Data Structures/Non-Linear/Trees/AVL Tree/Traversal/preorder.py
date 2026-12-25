@@ -148,3 +148,4 @@ if __name__ == "__main__":
         tree.insert(value)
 
     print("Preorder (root first):", tree.preorder())  # [20, 10, 15, 30, 40]
+

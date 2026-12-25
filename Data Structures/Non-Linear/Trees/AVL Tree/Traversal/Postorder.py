@@ -156,3 +156,4 @@ if __name__ == "__main__":
         tree.insert(value)
 
     print("Postorder (root last):", tree.postorder())  # [15, 10, 40, 30, 20]
+

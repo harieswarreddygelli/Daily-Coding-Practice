@@ -134,3 +134,5 @@ if __name__ == "__main__":
     found = tree.search(15)
     print("Found 15:", found.data if found else None)  # Found 15: 15
     print("Found 99:", tree.search(99))               # Found 99: None
+    
+    
